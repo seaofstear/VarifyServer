@@ -1,0 +1,70 @@
+0 verbose cli E:\node_js\node.exe E:\node_js\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.0
+2 info using node@v24.8.0
+3 silly config load:file:E:\node_js\node_modules\npm\npmrc
+4 silly config load:file:D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer\.npmrc
+5 silly config load:file:C:\Users\11411\.npmrc
+6 silly config load:file:E:\node_js\node_global\etc\npmrc
+7 verbose title npm install uuid
+8 verbose argv "install" "uuid" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer\.npm-cache\_logs\2026-06-06T09_05_59_273Z-
+10 verbose logfile D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer\.npm-cache\_logs\2026-06-06T09_05_59_273Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest uuid@*
+15 silly packumentCache full:https://registry.npmjs.org/uuid cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/uuid 1937ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/uuid set size:undefined disposed:false
+18 silly placeDep ROOT uuid@14.0.0 OK for: varifyserver@1.0.0 want: *
+19 silly reify moves {}
+20 silly audit bulk request {
+20 silly audit   '@grpc/grpc-js': [ '1.14.4' ],
+20 silly audit   '@grpc/proto-loader': [ '0.8.1' ],
+20 silly audit   '@js-sdsl/ordered-map': [ '4.4.2' ],
+20 silly audit   '@protobufjs/aspromise': [ '1.1.2' ],
+20 silly audit   '@protobufjs/base64': [ '1.1.2' ],
+20 silly audit   '@protobufjs/codegen': [ '2.0.5' ],
+20 silly audit   '@protobufjs/eventemitter': [ '1.1.1' ],
+20 silly audit   '@protobufjs/fetch': [ '1.1.1' ],
+20 silly audit   '@protobufjs/float': [ '1.0.2' ],
+20 silly audit   '@protobufjs/inquire': [ '1.1.2' ],
+20 silly audit   '@protobufjs/path': [ '1.1.2' ],
+20 silly audit   '@protobufjs/pool': [ '1.1.0' ],
+20 silly audit   '@protobufjs/utf8': [ '1.1.1' ],
+20 silly audit   '@types/node': [ '25.9.2' ],
+20 silly audit   'ansi-regex': [ '5.0.1' ],
+20 silly audit   'ansi-styles': [ '4.3.0' ],
+20 silly audit   cliui: [ '8.0.1' ],
+20 silly audit   'color-convert': [ '2.0.1' ],
+20 silly audit   'color-name': [ '1.1.4' ],
+20 silly audit   'emoji-regex': [ '8.0.0' ],
+20 silly audit   escalade: [ '3.2.0' ],
+20 silly audit   'get-caller-file': [ '2.0.5' ],
+20 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+20 silly audit   'lodash.camelcase': [ '4.3.0' ],
+20 silly audit   long: [ '5.3.2' ],
+20 silly audit   nodemailer: [ '8.0.10' ],
+20 silly audit   protobufjs: [ '7.6.2' ],
+20 silly audit   'require-directory': [ '2.1.1' ],
+20 silly audit   'string-width': [ '4.2.3' ],
+20 silly audit   'strip-ansi': [ '6.0.1' ],
+20 silly audit   'undici-types': [ '7.24.6' ],
+20 silly audit   'wrap-ansi': [ '7.0.0' ],
+20 silly audit   y18n: [ '5.0.8' ],
+20 silly audit   yargs: [ '17.7.2' ],
+20 silly audit   'yargs-parser': [ '21.1.1' ],
+20 silly audit   uuid: [ '14.0.0' ]
+20 silly audit }
+21 http cache uuid@https://registry.npmjs.org/uuid/-/uuid-14.0.0.tgz 0ms (cache hit)
+22 silly tarball no local data for uuid@https://registry.npmjs.org/uuid/-/uuid-14.0.0.tgz. Extracting by manifest.
+23 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 333ms
+24 silly audit report {}
+25 http fetch GET 200 https://registry.npmjs.org/uuid/-/uuid-14.0.0.tgz 4739ms (cache miss)
+26 silly ADD node_modules/uuid
+27 verbose cwd D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer
+28 verbose os Windows_NT 10.0.26100
+29 verbose node v24.8.0
+30 verbose npm  v11.6.0
+31 verbose exit 0
+32 info ok
