@@ -1,0 +1,139 @@
+0 verbose cli E:\node_js\node.exe E:\node_js\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.0
+2 info using node@v24.8.0
+3 silly config load:file:E:\node_js\node_modules\npm\npmrc
+4 silly config load:file:D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer\.npmrc
+5 silly config load:file:C:\Users\11411\.npmrc
+6 silly config load:file:E:\node_js\node_global\etc\npmrc
+7 verbose title npm install redis
+8 verbose argv "install" "redis" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer\.npm-cache\_logs\2026-06-08T07_35_22_233Z-
+10 verbose logfile D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer\.npm-cache\_logs\2026-06-08T07_35_22_233Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest redis@*
+15 silly packumentCache full:https://registry.npmjs.org/redis cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/redis 2365ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/redis set size:undefined disposed:false
+18 silly placeDep ROOT redis@6.0.0 OK for: varifyserver@1.0.0 want: *
+19 silly fetch manifest @redis/bloom@6.0.0
+20 silly packumentCache full:https://registry.npmjs.org/@redis%2fbloom cache-miss
+21 silly fetch manifest @redis/client@6.0.0
+22 silly packumentCache full:https://registry.npmjs.org/@redis%2fclient cache-miss
+23 silly fetch manifest @redis/json@6.0.0
+24 silly packumentCache full:https://registry.npmjs.org/@redis%2fjson cache-miss
+25 silly fetch manifest @redis/search@6.0.0
+26 silly packumentCache full:https://registry.npmjs.org/@redis%2fsearch cache-miss
+27 silly fetch manifest @redis/time-series@6.0.0
+28 silly packumentCache full:https://registry.npmjs.org/@redis%2ftime-series cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@redis%2fbloom 615ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/@redis%2fbloom set size:undefined disposed:false
+31 http fetch GET 200 https://registry.npmjs.org/@redis%2fjson 1064ms (cache miss)
+32 silly packumentCache full:https://registry.npmjs.org/@redis%2fjson set size:undefined disposed:false
+33 http fetch GET 200 https://registry.npmjs.org/@redis%2ftime-series 1284ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/@redis%2ftime-series set size:undefined disposed:false
+35 http fetch GET 200 https://registry.npmjs.org/@redis%2fsearch 1612ms (cache miss)
+36 silly packumentCache full:https://registry.npmjs.org/@redis%2fsearch set size:undefined disposed:false
+37 http fetch GET 200 https://registry.npmjs.org/@redis%2fclient 1624ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/@redis%2fclient set size:undefined disposed:false
+39 silly fetch manifest @node-rs/xxhash@^1.1.0
+40 silly packumentCache full:https://registry.npmjs.org/@node-rs%2fxxhash cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@node-rs%2fxxhash 585ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/@node-rs%2fxxhash set size:undefined disposed:false
+43 silly fetch manifest @opentelemetry/api@>=1 <2
+44 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 941ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:undefined disposed:false
+47 silly placeDep ROOT @redis/bloom@6.0.0 OK for: redis@6.0.0 want: 6.0.0
+48 silly placeDep ROOT @redis/client@6.0.0 OK for: @redis/bloom@6.0.0 want: ^6.0.0
+49 silly placeDep ROOT @redis/json@6.0.0 OK for: redis@6.0.0 want: 6.0.0
+50 silly placeDep ROOT @redis/search@6.0.0 OK for: redis@6.0.0 want: 6.0.0
+51 silly placeDep ROOT @redis/time-series@6.0.0 OK for: redis@6.0.0 want: 6.0.0
+52 silly fetch manifest cluster-key-slot@1.1.2
+53 silly packumentCache full:https://registry.npmjs.org/cluster-key-slot cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/cluster-key-slot 296ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/cluster-key-slot set size:undefined disposed:false
+56 silly placeDep ROOT cluster-key-slot@1.1.2 OK for: @redis/client@6.0.0 want: 1.1.2
+57 silly reify moves {}
+58 silly audit bulk request {
+58 silly audit   '@grpc/grpc-js': [ '1.14.4' ],
+58 silly audit   '@grpc/proto-loader': [ '0.8.1' ],
+58 silly audit   '@js-sdsl/ordered-map': [ '4.4.2' ],
+58 silly audit   '@protobufjs/aspromise': [ '1.1.2' ],
+58 silly audit   '@protobufjs/base64': [ '1.1.2' ],
+58 silly audit   '@protobufjs/codegen': [ '2.0.5' ],
+58 silly audit   '@protobufjs/eventemitter': [ '1.1.1' ],
+58 silly audit   '@protobufjs/fetch': [ '1.1.1' ],
+58 silly audit   '@protobufjs/float': [ '1.0.2' ],
+58 silly audit   '@protobufjs/inquire': [ '1.1.2' ],
+58 silly audit   '@protobufjs/path': [ '1.1.2' ],
+58 silly audit   '@protobufjs/pool': [ '1.1.0' ],
+58 silly audit   '@protobufjs/utf8': [ '1.1.1' ],
+58 silly audit   '@types/node': [ '25.9.2' ],
+58 silly audit   'ansi-regex': [ '5.0.1' ],
+58 silly audit   'ansi-styles': [ '4.3.0' ],
+58 silly audit   cliui: [ '8.0.1' ],
+58 silly audit   'color-convert': [ '2.0.1' ],
+58 silly audit   'color-name': [ '1.1.4' ],
+58 silly audit   'emoji-regex': [ '8.0.0' ],
+58 silly audit   escalade: [ '3.2.0' ],
+58 silly audit   'get-caller-file': [ '2.0.5' ],
+58 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+58 silly audit   'lodash.camelcase': [ '4.3.0' ],
+58 silly audit   long: [ '5.3.2' ],
+58 silly audit   nodemailer: [ '8.0.10' ],
+58 silly audit   protobufjs: [ '7.6.2' ],
+58 silly audit   'require-directory': [ '2.1.1' ],
+58 silly audit   'string-width': [ '4.2.3' ],
+58 silly audit   'strip-ansi': [ '6.0.1' ],
+58 silly audit   'undici-types': [ '7.24.6' ],
+58 silly audit   uuid: [ '14.0.0' ],
+58 silly audit   'wrap-ansi': [ '7.0.0' ],
+58 silly audit   y18n: [ '5.0.8' ],
+58 silly audit   yargs: [ '17.7.2' ],
+58 silly audit   'yargs-parser': [ '21.1.1' ],
+58 silly audit   redis: [ '6.0.0' ],
+58 silly audit   '@redis/bloom': [ '6.0.0' ],
+58 silly audit   '@redis/client': [ '6.0.0' ],
+58 silly audit   '@redis/json': [ '6.0.0' ],
+58 silly audit   '@redis/search': [ '6.0.0' ],
+58 silly audit   '@redis/time-series': [ '6.0.0' ],
+58 silly audit   'cluster-key-slot': [ '1.1.2' ]
+58 silly audit }
+59 http cache cluster-key-slot@https://registry.npmjs.org/cluster-key-slot/-/cluster-key-slot-1.1.2.tgz 0ms (cache hit)
+60 http cache @redis/search@https://registry.npmjs.org/@redis/search/-/search-6.0.0.tgz 0ms (cache hit)
+61 http cache @redis/time-series@https://registry.npmjs.org/@redis/time-series/-/time-series-6.0.0.tgz 0ms (cache hit)
+62 http cache @redis/json@https://registry.npmjs.org/@redis/json/-/json-6.0.0.tgz 0ms (cache hit)
+63 http cache redis@https://registry.npmjs.org/redis/-/redis-6.0.0.tgz 0ms (cache hit)
+64 silly tarball no local data for cluster-key-slot@https://registry.npmjs.org/cluster-key-slot/-/cluster-key-slot-1.1.2.tgz. Extracting by manifest.
+65 silly tarball no local data for @redis/search@https://registry.npmjs.org/@redis/search/-/search-6.0.0.tgz. Extracting by manifest.
+66 silly tarball no local data for @redis/time-series@https://registry.npmjs.org/@redis/time-series/-/time-series-6.0.0.tgz. Extracting by manifest.
+67 http cache @redis/client@https://registry.npmjs.org/@redis/client/-/client-6.0.0.tgz 0ms (cache hit)
+68 silly tarball no local data for @redis/json@https://registry.npmjs.org/@redis/json/-/json-6.0.0.tgz. Extracting by manifest.
+69 http cache @redis/bloom@https://registry.npmjs.org/@redis/bloom/-/bloom-6.0.0.tgz 0ms (cache hit)
+70 silly tarball no local data for redis@https://registry.npmjs.org/redis/-/redis-6.0.0.tgz. Extracting by manifest.
+71 silly tarball no local data for @redis/client@https://registry.npmjs.org/@redis/client/-/client-6.0.0.tgz. Extracting by manifest.
+72 silly tarball no local data for @redis/bloom@https://registry.npmjs.org/@redis/bloom/-/bloom-6.0.0.tgz. Extracting by manifest.
+73 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 277ms
+74 silly audit report {}
+75 http fetch GET 200 https://registry.npmjs.org/@redis/json/-/json-6.0.0.tgz 412ms (cache miss)
+76 http fetch GET 200 https://registry.npmjs.org/@redis/search/-/search-6.0.0.tgz 819ms (cache miss)
+77 http fetch GET 200 https://registry.npmjs.org/@redis/time-series/-/time-series-6.0.0.tgz 1055ms (cache miss)
+78 http fetch GET 200 https://registry.npmjs.org/cluster-key-slot/-/cluster-key-slot-1.1.2.tgz 1185ms (cache miss)
+79 http fetch GET 200 https://registry.npmjs.org/redis/-/redis-6.0.0.tgz 2057ms (cache miss)
+80 http fetch GET 200 https://registry.npmjs.org/@redis/bloom/-/bloom-6.0.0.tgz 2174ms (cache miss)
+81 http fetch GET 200 https://registry.npmjs.org/@redis/client/-/client-6.0.0.tgz 6789ms (cache miss)
+82 silly ADD node_modules/cluster-key-slot
+83 silly ADD node_modules/@redis/time-series
+84 silly ADD node_modules/@redis/search
+85 silly ADD node_modules/@redis/json
+86 silly ADD node_modules/@redis/client
+87 silly ADD node_modules/@redis/bloom
+88 silly ADD node_modules/redis
+89 verbose cwd D:\cppfile\vs2022\boostFile\ChatOnline\VarifyServer
+90 verbose os Windows_NT 10.0.26100
+91 verbose node v24.8.0
+92 verbose npm  v11.6.0
+93 verbose exit 0
+94 info ok
